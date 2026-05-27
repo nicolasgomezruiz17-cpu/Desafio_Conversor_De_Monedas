@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: black;
+    font-family:'Roboto';
+   
+}
+
+.main-title{
+    border-top: 2px solid grey;
+    border-bottom: 2px solid grey;
+    color: whitesmoke;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.card-principal h1, h4{
+    color: white;
+}
+
+.card-principal{
+    background-color: grey;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    border: 2px solid grey;
+    border-radius: 5px;
+}
+
+.input{
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid gray;
+    padding: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.list-button select{
+    width: 100%;
+}
+
+select{
+    border-radius: 5px;
+    padding: 8px;
+}
+
+button{
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid cornflowerblue;
+    background-color: cornflowerblue;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover{
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.list-button{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.show-amount{
+    color: greenyellow;
+}
+
+.graphic{
+    width: 100%;
+    max-width: 800px;
+    margin-top: 20px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* From Uiverse.io by sunn_2633 */ 
+.cyber-pattern {
+  width: 100%;
+  height: 100%;
+  background-color: #050505; /* Fond presque noir */
+
+  /* C'est ici que la magie opère. On empile plusieurs couches : */
+  background-image: 
+    /* 1. La Vignette (Ombre sur les bords pour l'effet cinéma) */
+    radial-gradient(circle at center, transparent 30%, #000 90%),
+    /* 2. GRILLE PRINCIPALE (Cyan - Grande) - Lignes Verticales & Horizontales */
+      linear-gradient(rgba(3, 233, 244, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(3, 233, 244, 0.1) 1px, transparent 1px),
+    /* 3. GRILLE SECONDAIRE (Magenta - Petite) - Lignes Verticales & Horizontales */
+      linear-gradient(rgba(217, 3, 244, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(217, 3, 244, 0.05) 1px, transparent 1px);
+
+  /* On définit la taille des grilles */
+  background-size:
+    100% 100%,
+    /* Vignette */ 60px 60px,
+    /* Grande grille Cyan (60px) */ 60px 60px,
+    20px 20px,
+    /* Petite grille Magenta (20px) */ 20px 20px;
+
+  /* On lance l'animation */
+  animation: cyber-move 10s linear infinite;
+}
+
+/* L'animation qui fait bouger les grilles */
+@keyframes cyber-move {
+  0% {
+    background-position:
+      0 0,
+      /* Vignette (ne bouge pas) */ 0 0,
+      0 0,
+      /* Grille Cyan (Départ) */ 0 0,
+      0 0; /* Grille Magenta (Départ) */
+  }
+  100% {
+    background-position:
+      0 0,
+      /* Vignette */ 60px 60px,
+      60px 60px,
+      /* Grille Cyan bouge de 60px (1 carreau) */ 40px 40px,
+      40px 40px; /* Grille Magenta bouge de 40px (plus vite/décalé) */
+  }
+}
+
+.cyber-pattern {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}

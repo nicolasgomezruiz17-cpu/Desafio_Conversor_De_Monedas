@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Style/Style.css">
+</head>
+<body>
+    <div class="cyber-pattern">
+    <main>
+        <h1 class="main-title">Conversor de monedas</h1>
+        <div class="card-principal">
+            <h1 >Pesos CLP</h1>
+            <input type="text" class="input" placeholder="Ingrese la cantidad en CLP">
+            <h4>Moneda a convertir: </h4>
+            <div class="list-button">
+                <select name="" id="options">
+                <option value="">Seleccione la moneda</option>
+                <option value="Dolares americanos">Dolares americanos</option>
+                <option value="Euros">Euros</option>
+            </select>
+            <button class="Button">Buscar</button>
+            </div>
+            
+            <p class="show-amount"></p>
+        </div>
+    </main>
+    <div class="graphic">
+    <canvas id="miGrafico"></canvas>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="./Js/Script.js"></script>
+    </div>
+</body>
+</html>
